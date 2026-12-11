@@ -1,4 +1,408 @@
 {
-  "competitions": [],
+  "competitions": [
+    {
+      "editions": [
+        {
+          "divisions": [],
+          "name": "UACWS 2022",
+          "path": "competitions/uacws/2022",
+          "rounds": [
+            {
+              "challenges": [
+                {
+                  "category": "crypto",
+                  "id": "uacws-2022-main-crypto-001",
+                  "name": "A_Computers_Best_Friend",
+                  "path": "competitions/uacws/2022/rounds/main/crypto/001-a-computers-best-friend",
+                  "slug": "001-a-computers-best-friend"
+                },
+                {
+                  "category": "crypto",
+                  "id": "uacws-2022-main-crypto-002",
+                  "name": "Blind_Soldier",
+                  "path": "competitions/uacws/2022/rounds/main/crypto/002-blind-soldier",
+                  "slug": "002-blind-soldier"
+                },
+                {
+                  "category": "crypto",
+                  "id": "uacws-2022-main-crypto-003",
+                  "name": "Buttons_Are_Utterly_Deceiving_On_Thee",
+                  "path": "competitions/uacws/2022/rounds/main/crypto/003-buttons-are-utterly-deceiving-on-thee",
+                  "slug": "003-buttons-are-utterly-deceiving-on-thee"
+                },
+                {
+                  "category": "crypto",
+                  "id": "uacws-2022-main-crypto-004",
+                  "name": "Common_modulus_numbers",
+                  "path": "competitions/uacws/2022/rounds/main/crypto/004-common-modulus-numbers",
+                  "slug": "004-common-modulus-numbers"
+                },
+                {
+                  "category": "crypto",
+                  "id": "uacws-2022-main-crypto-005",
+                  "name": "The_Alloy_of_Letters",
+                  "path": "competitions/uacws/2022/rounds/main/crypto/005-the-alloy-of-letters",
+                  "slug": "005-the-alloy-of-letters"
+                },
+                {
+                  "category": "crypto",
+                  "id": "uacws-2022-main-crypto-006",
+                  "name": "The_Hero_of_History",
+                  "path": "competitions/uacws/2022/rounds/main/crypto/006-the-hero-of-history",
+                  "slug": "006-the-hero-of-history"
+                },
+                {
+                  "category": "crypto",
+                  "id": "uacws-2022-main-crypto-007",
+                  "name": "The_Well_of_Chaos",
+                  "path": "competitions/uacws/2022/rounds/main/crypto/007-the-well-of-chaos",
+                  "slug": "007-the-well-of-chaos"
+                },
+                {
+                  "category": "crypto",
+                  "id": "uacws-2022-main-crypto-008",
+                  "name": "Vigenere_1",
+                  "path": "competitions/uacws/2022/rounds/main/crypto/008-vigenere-1",
+                  "slug": "008-vigenere-1"
+                },
+                {
+                  "category": "crypto",
+                  "id": "uacws-2022-main-crypto-009",
+                  "name": "Vigenere_2",
+                  "path": "competitions/uacws/2022/rounds/main/crypto/009-vigenere-2",
+                  "slug": "009-vigenere-2"
+                },
+                {
+                  "category": "crypto",
+                  "id": "uacws-2022-main-crypto-010",
+                  "name": "Vigenere_3",
+                  "path": "competitions/uacws/2022/rounds/main/crypto/010-vigenere-3",
+                  "slug": "010-vigenere-3"
+                },
+                {
+                  "category": "pwn",
+                  "id": "uacws-2022-main-pwn-001",
+                  "name": "Advanced_Remote_Module",
+                  "path": "competitions/uacws/2022/rounds/main/pwn/001-advanced-remote-module",
+                  "slug": "001-advanced-remote-module"
+                },
+                {
+                  "category": "pwn",
+                  "id": "uacws-2022-main-pwn-002",
+                  "name": "Badass_quotes",
+                  "path": "competitions/uacws/2022/rounds/main/pwn/002-badass-quotes",
+                  "slug": "002-badass-quotes"
+                },
+                {
+                  "category": "pwn",
+                  "id": "uacws-2022-main-pwn-003",
+                  "name": "Jail_Escape",
+                  "path": "competitions/uacws/2022/rounds/main/pwn/003-jail-escape",
+                  "slug": "003-jail-escape"
+                },
+                {
+                  "category": "pwn",
+                  "id": "uacws-2022-main-pwn-004",
+                  "name": "Noshell",
+                  "path": "competitions/uacws/2022/rounds/main/pwn/004-noshell",
+                  "slug": "004-noshell"
+                },
+                {
+                  "category": "rev",
+                  "id": "uacws-2022-main-rev-001",
+                  "name": "CodeCheck9000",
+                  "path": "competitions/uacws/2022/rounds/main/rev/001-codecheck9000",
+                  "slug": "001-codecheck9000"
+                },
+                {
+                  "category": "rev",
+                  "id": "uacws-2022-main-rev-002",
+                  "name": "hidden",
+                  "path": "competitions/uacws/2022/rounds/main/rev/002-hidden",
+                  "slug": "002-hidden"
+                },
+                {
+                  "category": "web",
+                  "id": "uacws-2022-main-web-001",
+                  "name": "BlinderEye",
+                  "path": "competitions/uacws/2022/rounds/main/web/001-blindereye",
+                  "slug": "001-blindereye"
+                },
+                {
+                  "category": "web",
+                  "id": "uacws-2022-main-web-002",
+                  "name": "Missing_Out",
+                  "path": "competitions/uacws/2022/rounds/main/web/002-missing-out",
+                  "slug": "002-missing-out"
+                },
+                {
+                  "category": "web",
+                  "id": "uacws-2022-main-web-003",
+                  "name": "deserial_killer",
+                  "path": "competitions/uacws/2022/rounds/main/web/003-deserial-killer",
+                  "slug": "003-deserial-killer"
+                },
+                {
+                  "category": "web",
+                  "id": "uacws-2022-main-web-004",
+                  "name": "release_unicorn",
+                  "path": "competitions/uacws/2022/rounds/main/web/004-release-unicorn",
+                  "slug": "004-release-unicorn"
+                }
+              ],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/uacws/2022/rounds/main"
+            }
+          ],
+          "year": 2022
+        }
+      ],
+      "id": "uacws",
+      "name": "UACWS",
+      "path": "competitions/uacws"
+    },
+    {
+      "editions": [
+        {
+          "divisions": [],
+          "name": "upCTF 2026",
+          "path": "competitions/upctf/2026",
+          "rounds": [
+            {
+              "challenges": [
+                {
+                  "category": "crypto",
+                  "id": "upctf-2026-main-crypto-001",
+                  "name": "Hidden_Signal",
+                  "path": "competitions/upctf/2026/rounds/main/crypto/001-hidden-signal",
+                  "slug": "001-hidden-signal"
+                },
+                {
+                  "category": "crypto",
+                  "id": "upctf-2026-main-crypto-002",
+                  "name": "LH_RH",
+                  "path": "competitions/upctf/2026/rounds/main/crypto/002-lh-rh",
+                  "slug": "002-lh-rh"
+                },
+                {
+                  "category": "crypto",
+                  "id": "upctf-2026-main-crypto-003",
+                  "name": "Weird_Equations",
+                  "path": "competitions/upctf/2026/rounds/main/crypto/003-weird-equations",
+                  "slug": "003-weird-equations"
+                },
+                {
+                  "category": "crypto",
+                  "id": "upctf-2026-main-crypto-004",
+                  "name": "vibedns",
+                  "path": "competitions/upctf/2026/rounds/main/crypto/004-vibedns",
+                  "slug": "004-vibedns"
+                },
+                {
+                  "category": "crypto",
+                  "id": "upctf-2026-main-crypto-005",
+                  "name": "xSTFs_Decryption_Capsule",
+                  "path": "competitions/upctf/2026/rounds/main/crypto/005-xstfs-decryption-capsule",
+                  "slug": "005-xstfs-decryption-capsule"
+                },
+                {
+                  "category": "forensics",
+                  "id": "upctf-2026-main-forensics-001",
+                  "name": "Remember_Me",
+                  "path": "competitions/upctf/2026/rounds/main/forensics/001-remember-me",
+                  "slug": "001-remember-me"
+                },
+                {
+                  "category": "forensics",
+                  "id": "upctf-2026-main-forensics-002",
+                  "name": "xSTFs_Annual_Security_Report",
+                  "path": "competitions/upctf/2026/rounds/main/forensics/002-xstfs-annual-security-report",
+                  "slug": "002-xstfs-annual-security-report"
+                },
+                {
+                  "category": "misc",
+                  "id": "upctf-2026-main-misc-001",
+                  "name": "Deoxyribonucleic_acid",
+                  "path": "competitions/upctf/2026/rounds/main/misc/001-deoxyribonucleic-acid",
+                  "slug": "001-deoxyribonucleic-acid"
+                },
+                {
+                  "category": "misc",
+                  "id": "upctf-2026-main-misc-002",
+                  "name": "Happy_new_year",
+                  "path": "competitions/upctf/2026/rounds/main/misc/002-happy-new-year",
+                  "slug": "002-happy-new-year"
+                },
+                {
+                  "category": "misc",
+                  "id": "upctf-2026-main-misc-003",
+                  "name": "Jailed",
+                  "path": "competitions/upctf/2026/rounds/main/misc/003-jailed",
+                  "slug": "003-jailed"
+                },
+                {
+                  "category": "osint",
+                  "id": "upctf-2026-main-osint-001",
+                  "name": "Boo",
+                  "path": "competitions/upctf/2026/rounds/main/osint/001-boo",
+                  "slug": "001-boo"
+                },
+                {
+                  "category": "osint",
+                  "id": "upctf-2026-main-osint-002",
+                  "name": "DIG",
+                  "path": "competitions/upctf/2026/rounds/main/osint/002-dig",
+                  "slug": "002-dig"
+                },
+                {
+                  "category": "osint",
+                  "id": "upctf-2026-main-osint-003",
+                  "name": "Left_Behind",
+                  "path": "competitions/upctf/2026/rounds/main/osint/003-left-behind",
+                  "slug": "003-left-behind"
+                },
+                {
+                  "category": "osint",
+                  "id": "upctf-2026-main-osint-004",
+                  "name": "Running_Enthusiast",
+                  "path": "competitions/upctf/2026/rounds/main/osint/004-running-enthusiast",
+                  "slug": "004-running-enthusiast"
+                },
+                {
+                  "category": "pwn",
+                  "id": "upctf-2026-main-pwn-001",
+                  "name": "EU_Filter",
+                  "path": "competitions/upctf/2026/rounds/main/pwn/001-eu-filter",
+                  "slug": "001-eu-filter"
+                },
+                {
+                  "category": "pwn",
+                  "id": "upctf-2026-main-pwn-002",
+                  "name": "Generous_Allocator",
+                  "path": "competitions/upctf/2026/rounds/main/pwn/002-generous-allocator",
+                  "slug": "002-generous-allocator"
+                },
+                {
+                  "category": "pwn",
+                  "id": "upctf-2026-main-pwn-003",
+                  "name": "car_museum",
+                  "path": "competitions/upctf/2026/rounds/main/pwn/003-car-museum",
+                  "slug": "003-car-museum"
+                },
+                {
+                  "category": "pwn",
+                  "id": "upctf-2026-main-pwn-004",
+                  "name": "cyberchump",
+                  "path": "competitions/upctf/2026/rounds/main/pwn/004-cyberchump",
+                  "slug": "004-cyberchump"
+                },
+                {
+                  "category": "rev",
+                  "id": "upctf-2026-main-rev-001",
+                  "name": "Inconspicuous_Program",
+                  "path": "competitions/upctf/2026/rounds/main/rev/001-inconspicuous-program",
+                  "slug": "001-inconspicuous-program"
+                },
+                {
+                  "category": "rev",
+                  "id": "upctf-2026-main-rev-002",
+                  "name": "Locked_Temple",
+                  "path": "competitions/upctf/2026/rounds/main/rev/002-locked-temple",
+                  "slug": "002-locked-temple"
+                },
+                {
+                  "category": "rev",
+                  "id": "upctf-2026-main-rev-003",
+                  "name": "Minecraft_Enterprise_Edition",
+                  "path": "competitions/upctf/2026/rounds/main/rev/003-minecraft-enterprise-edition",
+                  "slug": "003-minecraft-enterprise-edition"
+                },
+                {
+                  "category": "rev",
+                  "id": "upctf-2026-main-rev-004",
+                  "name": "Old_Calculator",
+                  "path": "competitions/upctf/2026/rounds/main/rev/004-old-calculator",
+                  "slug": "004-old-calculator"
+                },
+                {
+                  "category": "web",
+                  "id": "upctf-2026-main-web-001",
+                  "name": "0day_on_ipaddress",
+                  "path": "competitions/upctf/2026/rounds/main/web/001-0day-on-ipaddress",
+                  "slug": "001-0day-on-ipaddress"
+                },
+                {
+                  "category": "web",
+                  "id": "upctf-2026-main-web-002",
+                  "name": "Media_meeting",
+                  "path": "competitions/upctf/2026/rounds/main/web/002-media-meeting",
+                  "slug": "002-media-meeting"
+                },
+                {
+                  "category": "web",
+                  "id": "upctf-2026-main-web-003",
+                  "name": "Microsoft_Axel",
+                  "path": "competitions/upctf/2026/rounds/main/web/003-microsoft-axel",
+                  "slug": "003-microsoft-axel"
+                },
+                {
+                  "category": "web",
+                  "id": "upctf-2026-main-web-004",
+                  "name": "Microsoft_Axel_Revenge",
+                  "path": "competitions/upctf/2026/rounds/main/web/004-microsoft-axel-revenge",
+                  "slug": "004-microsoft-axel-revenge"
+                },
+                {
+                  "category": "web",
+                  "id": "upctf-2026-main-web-005",
+                  "name": "Ouro_no_Pesco_o",
+                  "path": "competitions/upctf/2026/rounds/main/web/005-ouro-no-pesco-o",
+                  "slug": "005-ouro-no-pesco-o"
+                },
+                {
+                  "category": "web",
+                  "id": "upctf-2026-main-web-006",
+                  "name": "Ouro_no_Pesco_o_Revenge",
+                  "path": "competitions/upctf/2026/rounds/main/web/006-ouro-no-pesco-o-revenge",
+                  "slug": "006-ouro-no-pesco-o-revenge"
+                },
+                {
+                  "category": "web",
+                  "id": "upctf-2026-main-web-007",
+                  "name": "Post_Builder",
+                  "path": "competitions/upctf/2026/rounds/main/web/007-post-builder",
+                  "slug": "007-post-builder"
+                },
+                {
+                  "category": "web",
+                  "id": "upctf-2026-main-web-008",
+                  "name": "Solar_Eclipse",
+                  "path": "competitions/upctf/2026/rounds/main/web/008-solar-eclipse",
+                  "slug": "008-solar-eclipse"
+                },
+                {
+                  "category": "web",
+                  "id": "upctf-2026-main-web-009",
+                  "name": "mAuth",
+                  "path": "competitions/upctf/2026/rounds/main/web/009-mauth",
+                  "slug": "009-mauth"
+                }
+              ],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/upctf/2026/rounds/main"
+            }
+          ],
+          "year": 2026
+        }
+      ],
+      "id": "upctf",
+      "name": "upCTF",
+      "path": "competitions/upctf"
+    }
+  ],
   "schema_version": "1.0"
 }
