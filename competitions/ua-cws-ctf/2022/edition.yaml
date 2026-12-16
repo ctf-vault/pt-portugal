@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: ua-cws-ctf-2022
+competition_id: ua-cws-ctf
+year: 2022
+name: UACWS 2022
+status: completed
+verification: verified
+dates:
+  start: '2022-05-23'
+  end: '2022-05-27'
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: CTFtime event 1674
+  url: https://ctftime.org/event/1674/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/UACWS/2022
+  type: third_party_archive
+  accessed: '2026-12-05'
+challenge_materials_imported: true
+notes: null

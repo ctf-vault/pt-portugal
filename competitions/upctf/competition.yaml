@@ -1,0 +1,30 @@
+schema_version: '1.0'
+id: upctf
+name: upCTF
+country: PT
+organizer:
+  name: xSTF
+  website: https://sigarra.up.pt/fcup/pt/web_page.inicial
+website: https://ctf.xstf.pt/
+description: upCTF is a capture-the-flag competition organised by xSTF. The archive contains 1 edition(s), from 2026 to 2026.
+metadata:
+  established_year: 2026
+  recurring: false
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/1481/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 3073
+  url: https://ctftime.org/event/3073/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/upCTF
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.
